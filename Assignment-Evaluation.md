@@ -1,0 +1,4 @@
+Welcome to the nbapi wiki!
+# Assignment Evaluation
+
+After digging around the sports_data_api gem specs, I was able to create the methods necessary to populate the teams table as well as the games table to the seeds.rb file. I spent quite a bit of time in the console reviewing the data that was returned. The awesome_print gem really came in handy. I populated the games table with all of the games and just realized as I was submitting my issues that the assignment states to only add the upcoming games. I defined a simple scope for upcoming games which I will also use when determining whether a bet can be placed on a game. I have to implement adding fake money to an account and placing actual bets. I have come up with a plan that I feel will work. I haven't really done much with the look of the app. I plan to keep it really simple so I can get additional tasks on the assignments' list completed.
